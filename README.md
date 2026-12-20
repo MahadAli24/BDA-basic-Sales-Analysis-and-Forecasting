@@ -172,4 +172,6 @@ This project demonstrates practical implementation of:
 
 ## Author
 
+MahadAli24
+
 Developed as a Big Data academic project.
